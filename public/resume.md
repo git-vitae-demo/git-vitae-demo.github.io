@@ -1,7 +1,7 @@
-# Alex Rivera
-**Full-Stack Engineer**
+# Git Vitae
+**Portfolio-Resume Engineer**
 
-San Francisco, CA · alex@example.com · [Github](https://github.com/yourusername) · [Linkedin](https://linkedin.com/in/yourusername)
+San Francisco, CA · git-vitae@proton.me · [Github](https://github.com/yourusername) · [Linkedin](https://linkedin.com/in/yourusername)
 
 > **Open to new opportunities**
 
